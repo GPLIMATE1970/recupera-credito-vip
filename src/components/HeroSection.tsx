@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Award, Users, TrendingUp } from "lucide-react";
-import heroLawyer from "@/assets/hero-lawyer.jpg";
+// Using uploaded professional photo
 import courthouseBg from "@/assets/courthouse-bg.jpg";
 
 export const HeroSection = () => {
@@ -70,7 +70,7 @@ export const HeroSection = () => {
           <div className="relative animate-slide-in">
             <div className="relative">
               <img 
-                src={heroLawyer}
+                src="/lovable-uploads/89a37cb6-2aec-414e-8662-5351aa65c32e.png"
                 alt="Gustavo Peixoto Lima - Advogado Especialista em Recuperação de Créditos"
                 className="rounded-lg shadow-elegant w-full max-w-md mx-auto"
               />
