@@ -21,6 +21,15 @@ export const HeroSection = () => {
           {/* Content Side */}
           <div className="text-white space-y-8 animate-fade-in">
             <div className="space-y-4">
+              {/* Logo */}
+              <div className="mb-6">
+                <img 
+                  src="/lovable-uploads/681bf568-dabd-471f-8b82-8f946ff160fd.png"
+                  alt="GP Advogados Associados"
+                  className="h-16 w-auto"
+                />
+              </div>
+              
               <div className="flex items-center gap-2 text-secondary font-medium">
                 <Award className="w-5 h-5" />
                 <span>Mentorado pelo Professor José de Andrade</span>
