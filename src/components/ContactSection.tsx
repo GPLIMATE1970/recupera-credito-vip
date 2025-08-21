@@ -75,7 +75,7 @@ export const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold mb-1">E-mail</h4>
-                    <p className="text-white/90">gustavo@gustavopeixoto.con</p>
+                    <p className="text-white/90">gustavo@gustavopeixoto.com</p>
                     <p className="text-sm text-white/70">Resposta em até 24h</p>
                   </div>
                 </div>
