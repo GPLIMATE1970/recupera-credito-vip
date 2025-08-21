@@ -4,7 +4,7 @@ import { ArrowRight, Award, Users, TrendingUp } from "lucide-react";
 import courthouseBg from "@/assets/courthouse-bg.jpg";
 export const HeroSection = () => {
   return <section className="relative min-h-screen flex items-center bg-gradient-hero overflow-hidden" style={{
-    backgroundImage: `linear-gradient(135deg, rgba(33, 68, 145, 0.9) 0%, rgba(41, 84, 178, 0.9) 100%), url(${courthouseBg})`,
+    backgroundImage: `linear-gradient(135deg, rgba(0, 47, 95, 0.9) 0%, rgba(0, 77, 153, 0.8) 100%), url(${courthouseBg})`,
     backgroundSize: 'cover',
     backgroundPosition: 'center',
     backgroundRepeat: 'no-repeat'

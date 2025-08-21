@@ -8,41 +8,41 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Base colors - Professional Legal Theme */
+    /* Base colors - Elegant Professional Theme */
     --background: 0 0% 100%;
-    --foreground: 210 20% 8%;
+    --foreground: 215 25% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 210 20% 8%;
+    --card-foreground: 215 25% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 210 20% 8%;
+    --popover-foreground: 215 25% 15%;
 
-    /* Primary - Professional Red matching logo */
-    --primary: 0 59% 51%;
+    /* Primary - Sophisticated Navy Blue */
+    --primary: 215 85% 25%;
     --primary-foreground: 0 0% 98%;
-    --primary-light: 0 59% 65%;
-    --primary-lighter: 0 59% 85%;
+    --primary-light: 215 75% 35%;
+    --primary-lighter: 215 65% 45%;
 
-    /* Secondary - Gold for Success & Prosperity */
-    --secondary: 45 100% 50%;
-    --secondary-foreground: 210 20% 8%;
-    --secondary-light: 45 100% 85%;
+    /* Secondary - Refined Gold */
+    --secondary: 40 85% 60%;
+    --secondary-foreground: 215 25% 15%;
+    --secondary-light: 40 75% 75%;
 
-    /* Muted - Professional Grays */
-    --muted: 210 40% 96%;
-    --muted-foreground: 210 20% 45%;
+    /* Muted - Warm Grays */
+    --muted: 215 15% 96%;
+    --muted-foreground: 215 15% 50%;
 
-    /* Accent - Elegant Blue-Gray */
-    --accent: 210 40% 96%;
-    --accent-foreground: 210 20% 8%;
+    /* Accent - Sophisticated Blue-Gray */
+    --accent: 215 20% 92%;
+    --accent-foreground: 215 25% 15%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 210 100% 12%;
+    --border: 215 20% 88%;
+    --input: 215 20% 88%;
+    --ring: 215 85% 25%;
 
     --radius: 0.5rem;
 
@@ -63,15 +63,15 @@ All colors MUST be HSL.
     --sidebar-ring: 217.2 91.2% 59.8%;
     
     /* Custom Design System Classes */
-    /* Gradients for Legal Branding */
+    /* Elegant Gradients */
     --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
-    --gradient-secondary: linear-gradient(135deg, hsl(var(--secondary)), hsl(45 100% 60%));
-    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary-light)) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(var(--secondary)), hsl(40 75% 70%));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary-lighter)) 100%);
     
-    /* Shadows */
-    --shadow-elegant: 0 10px 30px -10px hsl(var(--primary) / 0.3);
-    --shadow-glow: 0 0 40px hsl(var(--secondary) / 0.2);
-    --shadow-card: 0 4px 20px -4px hsl(var(--primary) / 0.15);
+    /* Refined Shadows */
+    --shadow-elegant: 0 12px 40px -8px hsl(var(--primary) / 0.25);
+    --shadow-glow: 0 0 30px hsl(var(--secondary) / 0.3);
+    --shadow-card: 0 6px 25px -6px hsl(var(--primary) / 0.12);
     
     /* Animations */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -79,36 +79,36 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 210 20% 4%;
-    --foreground: 210 40% 98%;
+    --background: 215 25% 6%;
+    --foreground: 215 15% 95%;
 
-    --card: 210 20% 6%;
-    --card-foreground: 210 40% 98%;
+    --card: 215 25% 8%;
+    --card-foreground: 215 15% 95%;
 
-    --popover: 210 20% 6%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 215 25% 8%;
+    --popover-foreground: 215 15% 95%;
 
-    --primary: 0 59% 65%;
-    --primary-foreground: 0 0% 98%;
-    --primary-light: 0 59% 75%;
-    --primary-lighter: 0 59% 25%;
+    --primary: 215 75% 65%;
+    --primary-foreground: 215 25% 6%;
+    --primary-light: 215 65% 75%;
+    --primary-lighter: 215 85% 35%;
 
-    --secondary: 45 100% 60%;
-    --secondary-foreground: 210 20% 4%;
-    --secondary-light: 45 100% 25%;
+    --secondary: 40 75% 65%;
+    --secondary-foreground: 215 25% 6%;
+    --secondary-light: 40 65% 45%;
 
-    --muted: 210 20% 12%;
-    --muted-foreground: 210 20% 65%;
+    --muted: 215 25% 14%;
+    --muted-foreground: 215 15% 70%;
 
-    --accent: 210 20% 12%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 215 25% 14%;
+    --accent-foreground: 215 15% 95%;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 215 15% 95%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 215 75% 65%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
