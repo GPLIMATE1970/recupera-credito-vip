@@ -41,7 +41,7 @@ export const HeroSection = () => {
               </h1>
               
               <p className="text-xl text-white/90 max-w-2xl">
-                Especialista em recuperação de créditos com mais de <strong className="text-secondary">1.000 processos</strong> administrados. 
+                Especialista em recuperação de créditos com mais de <strong className="text-secondary">1.474 processos</strong> administrados. 
                 Em 2024 já foram recuperados <strong className="text-secondary">R$ 2.438.258,00</strong> para nossos clientes.
               </p>
             </div>
@@ -49,16 +49,19 @@ export const HeroSection = () => {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-secondary">R$ 2,4M+</div>
-                <div className="text-sm text-white/80">Recuperados em 2024</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-secondary">1.000+</div>
+                <div className="text-3xl font-bold text-secondary">1.474</div>
                 <div className="text-sm text-white/80">Processos Administrados</div>
+                <div className="text-xs text-white/60">Fonte: Escavador</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-secondary">Nacional</div>
-                <div className="text-sm text-white/80">Atendimento</div>
+                <div className="text-3xl font-bold text-secondary">29+</div>
+                <div className="text-sm text-white/80">Anos de Experiência</div>
+                <div className="text-xs text-white/60">14 agronegócio + 15 advocacia</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-secondary">7+</div>
+                <div className="text-sm text-white/80">Estados de Atuação</div>
+                <div className="text-xs text-white/60">Território Nacional</div>
               </div>
             </div>
 
