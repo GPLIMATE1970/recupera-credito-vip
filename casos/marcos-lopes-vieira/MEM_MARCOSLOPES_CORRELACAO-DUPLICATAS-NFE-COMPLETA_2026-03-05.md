@@ -1,0 +1,26 @@
+# MEMORIA MARCOS LOPES VIEIRA 2026-03-05
+
+| Conversa: Analise de correlacao entre duplicatas faturas NF-e e instrumentos de protesto COOPERCITRUS
+| Data: 05/03/2026
+| Processo: 5068713-59.2025.8.13.0702
+| Status: CONCLUIDO
+
+| NF-e 000027492 emitida em 03/07/2024 COOPERCITRUS CNPJ 45.236.791/0209-74 para MARCOS LOPES VIEIRA CPF 232.391.401-44 FAZENDA LONDRINA TUPACIGUARA MG valor R$ 8.640,01 chave 31240745236791020974550010000274921551978762
+
+| Faturas NF-e:
+| 0099265323-001 R$1728,00 02/08/2024
+| 0099265323-002 R$1728,00 01/09/2024
+| 0099265323-003 R$1728,00 01/10/2024
+| 0099265323-004 R$1728,00 31/10/2024
+| 0099265323-005 R$1728,01 30/11/2024
+
+| Duplicatas protestadas:
+| 9014850934/3 R$1728,00 01/10/2024
+| 9014850934/4 R$1728,00 31/10/2024
+| 9014850934/5 R$1728,01 30/11/2024
+
+| Protestos Livro 9579 folhas 256 257 258 distribuicao 22/09/2025
+
+| DISCREPANCIA: numero fatura NF-e 0099265323 difere do numero duplicata 9014850934 violando Lei 5474/1968 art 2 par 1
+
+| PENDENCIAS: consultar XML SEFAZ-MG bloco cobr/dup verificar situacao NF-e apurar parcelas /1 e /2 elaborar peca processual
