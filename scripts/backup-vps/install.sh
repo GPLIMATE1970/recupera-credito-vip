@@ -76,7 +76,7 @@ PRÓXIMOS PASSOS (obrigatório antes de ativar o timer):
      Em vez disso, rode dry-run manual:
        sudo rclone --config $CONF_DIR/rclone.conf sync --dry-run -v \\
          "dropbox:Gustavo Peixoto Lima_Advocacia e Consultoria Jurídica/LIDERHUB" \\
-         vultr:gpl-backup/LIDERHUB | head -50
+         vultr:gp-juridico-2026/LIDERHUB | head -50
 
   6. Ative o timer diário (02:00):
        sudo systemctl enable --now gpl-backup.timer

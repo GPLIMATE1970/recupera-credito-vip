@@ -1,12 +1,12 @@
 # Backup diário Dropbox → Vultr Object Storage (deploy no VPS)
 
-Sincroniza **diariamente às 02:00** as pastas `LIDERHUB` e `ARMAN` do Dropbox para o bucket Vultr `gpl-backup`, em prefixos separados (`LIDERHUB/` e `ARMAN/`). Modo espelho com `rclone sync` (deleções no Dropbox propagam para o Vultr).
+Sincroniza **diariamente às 02:00** as pastas `LIDERHUB` e `ARMAN` do Dropbox para o bucket Vultr `gp-juridico-2026`, em prefixos separados (`LIDERHUB/` e `ARMAN/`). Modo espelho com `rclone sync` (deleções no Dropbox propagam para o Vultr).
 
 > Esta versão roda no **VPS Vultr (Linux)** e busca os arquivos direto do Dropbox via OAuth. Não depende do PC Windows estar ligado. Substitui a rotina antiga em [../backup/](../backup/) (Windows + Task Scheduler).
 
 ## Pré-requisitos
 
-1. **Bucket Vultr** criado (sugestão: `gpl-backup`, região `atl2`). Habilitar *Versioning* é altamente recomendado.
+1. **Bucket Vultr** criado (`gp-juridico-2026`, região `atl2`). Habilitar *Versioning* é altamente recomendado.
 2. **Chaves S3 Vultr rotacionadas** (as antigas foram expostas em chat).
 3. **VPS Linux** com acesso root via SSH (Debian/Ubuntu/Rocky/Alma testados).
 4. **Token OAuth do Dropbox** — gerado uma vez em máquina com navegador (passo 2 abaixo).
@@ -77,7 +77,7 @@ sudo rclone --config /etc/gpl-backup/rclone.conf lsd vultr:
 # 3. Dry-run de um sync (não copia nada, só mostra o que faria):
 sudo rclone --config /etc/gpl-backup/rclone.conf sync --dry-run -v \
   "dropbox:Gustavo Peixoto Lima_Advocacia e Consultoria Jurídica/LIDERHUB" \
-  vultr:gpl-backup/LIDERHUB | head -50
+  vultr:gp-juridico-2026/LIDERHUB | head -50
 ```
 
 Se todos os três OK, prosseguir.
@@ -105,8 +105,8 @@ tail -f /var/log/gpl-backup/sync-$(date +%Y%m%d).log
 
 ```bash
 # Tamanho/contagem no Vultr:
-sudo rclone --config /etc/gpl-backup/rclone.conf size vultr:gpl-backup/LIDERHUB
-sudo rclone --config /etc/gpl-backup/rclone.conf size vultr:gpl-backup/ARMAN
+sudo rclone --config /etc/gpl-backup/rclone.conf size vultr:gp-juridico-2026/LIDERHUB
+sudo rclone --config /etc/gpl-backup/rclone.conf size vultr:gp-juridico-2026/ARMAN
 
 # Comparar com o Dropbox:
 sudo rclone --config /etc/gpl-backup/rclone.conf size \
@@ -123,7 +123,7 @@ Para baixar uma pasta do Vultr de volta para algum lugar:
 
 ```bash
 sudo rclone --config /etc/gpl-backup/rclone.conf sync \
-  vultr:gpl-backup/LIDERHUB \
+  vultr:gp-juridico-2026/LIDERHUB \
   /caminho/restauracao/LIDERHUB
 ```
 

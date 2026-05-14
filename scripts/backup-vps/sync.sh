@@ -8,7 +8,7 @@
 set -euo pipefail
 
 CONF="/etc/gpl-backup/rclone.conf"
-BUCKET="vultr:gpl-backup"
+BUCKET="vultr:gp-juridico-2026"
 DROPBOX_BASE="dropbox:Gustavo Peixoto Lima_Advocacia e Consultoria Jurídica"
 LOG_DIR="/var/log/gpl-backup"
 FOLDERS=("LIDERHUB" "ARMAN")
