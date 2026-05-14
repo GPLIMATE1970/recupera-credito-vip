@@ -1,0 +1,26 @@
+# Configuração rclone para GPL Backup.
+# Cópia esperada em: /etc/gpl-backup/rclone.conf (chmod 600, root:root).
+#
+# Como gerar o bloco [dropbox]:
+#   1. Em uma máquina com navegador, instale rclone: curl https://rclone.org/install.sh | sudo bash
+#   2. Rode: rclone authorize "dropbox"
+#   3. Faça login no Dropbox no navegador que abrir, autorize.
+#   4. Copie o token JSON impresso no terminal e cole no campo `token =` abaixo.
+#
+# Como obter as chaves [vultr]:
+#   Painel Vultr → Object Storage → seu bucket → Overview → S3 Credentials.
+#   ROTACIONE as chaves antes de usar em produção (as antigas foram expostas em chat).
+
+[dropbox]
+type = dropbox
+token = {"access_token":"REPLACE","token_type":"bearer","refresh_token":"REPLACE","expiry":"2026-01-01T00:00:00Z"}
+
+[vultr]
+type = s3
+provider = Other
+env_auth = false
+access_key_id = REPLACE_VULTR_ACCESS_KEY
+secret_access_key = REPLACE_VULTR_SECRET_KEY
+endpoint = https://atl2.vultrobjects.com
+region = atl2
+acl = private
