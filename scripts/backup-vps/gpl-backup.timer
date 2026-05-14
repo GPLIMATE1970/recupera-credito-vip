@@ -1,0 +1,12 @@
+[Unit]
+Description=Dispara GPL Backup diariamente às 02:00
+Requires=gpl-backup.service
+
+[Timer]
+OnCalendar=*-*-* 02:00:00
+Persistent=true
+RandomizedDelaySec=300
+Unit=gpl-backup.service
+
+[Install]
+WantedBy=timers.target

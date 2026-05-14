@@ -1,0 +1,16 @@
+; Vultr Object Storage - rclone config TEMPLATE
+;
+; Copie este arquivo para C:\Tools\gpl-backup\rclone.conf no Windows
+; e substitua as chaves abaixo pelas SUAS chaves (rotacionadas) do painel Vultr.
+;
+; NUNCA commitar o rclone.conf real - apenas este .example.
+
+[vultr]
+type = s3
+provider = Other
+env_auth = false
+access_key_id = SUA_ACCESS_KEY_AQUI
+secret_access_key = SUA_SECRET_KEY_AQUI
+endpoint = https://atl2.vultrobjects.com
+region = atl2
+acl = private
